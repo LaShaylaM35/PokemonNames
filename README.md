@@ -1,1 +1,1 @@
-# PikachuNames
+# PokemonNames
